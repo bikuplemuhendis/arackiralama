@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "title": "Rentcar Premium | Araç Kiralama",
+    "description": "Türkiye genelinde havalimanı ve şehir ofislerinden premium araç kiralama."
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "vehicles": "Araçlarımız",
+    "campaigns": "Kampanyalar",
+    "corporate": "Kurumsal",
+    "blog": "Blog",
+    "contact": "İletişim",
+    "login": "Giriş Yap",
+    "register": "Üye Ol",
+    "account": "Hesabım",
+    "admin": "Yönetim",
+    "logout": "Çıkış",
+    "support": "Destek"
+  },
+  "hero": {
+    "pickup": "Alış Yeri",
+    "dropoff": "Teslim Yeri",
+    "pickupDate": "Alış Tarihi",
+    "dropoffDate": "Teslim Tarihi",
+    "selectPlace": "Alış yeri seçin",
+    "selectDrop": "Teslim yeri seçin",
+    "search": "Araçları Listele"
+  },
+  "trust": {
+    "customers": "Mutlu Müşteri",
+    "rating": "Müşteri Puanı",
+    "roadside": "Yol Yardım",
+    "secure": "Güvenli Ödeme",
+    "secureValue": "%100 Güvenli"
+  },
+  "fleet": {
+    "title": "Size Uygun Aracı Seçin",
+    "subtitle": "İhtiyacınıza uygun premium araç seçeneklerini keşfedin.",
+    "all": "Tümü",
+    "seeAll": "Tüm Araçları Gör",
+    "rent": "Hemen Kirala",
+    "perDay": "/ gün",
+    "empty": "Bu kategoride henüz araç bulunmuyor.",
+    "automatic": "Otomatik",
+    "manual": "Manuel",
+    "petrol": "Benzin",
+    "diesel": "Dizel",
+    "hybrid": "Hibrit",
+    "electric": "Elektrik",
+    "seats": "{{count}} Kişi",
+    "bags": "{{count}} Parça"
+  },
+  "steps": {
+    "title": "Kiralama Süreci Nasıl İşler?",
+    "subtitle": "Aracınızı üç kolay adımda kiralayın.",
+    "oneTitle": "Rezervasyon Yapın",
+    "oneBody": "Tarih ve lokasyon seçiminizi yapın.",
+    "twoTitle": "Aracınızı Teslim Alın",
+    "twoBody": "Belirlediğiniz lokasyondan alın.",
+    "threeTitle": "Keyifle Kullanın",
+    "threeBody": "Konforlu sürüşün tadını çıkarın."
+  },
+  "locations": {
+    "title": "Popüler Teslim Noktaları",
+    "subtitle": "Size en yakın teslim noktasını seçin.",
+    "cars": "{{count}}+ Araç"
+  },
+  "corporate": {
+    "title": "Kurumsal Araç Kiralama",
+    "subtitle": "Şirketinize özel çözümler, avantajlı fiyatlar ve fatura kolaylığı ile işinizi kolaylaştıralım.",
+    "cta": "Teklif Alın",
+    "company": "Şirket adı",
+    "contact": "Yetkili adı",
+    "fleet": "Filo ihtiyacı",
+    "send": "Teklif Gönder",
+    "success": "Talebiniz alındı. Kurumsal ekibimiz sizinle iletişime geçecek."
+  },
+  "faq": {
+    "title": "Sıkça Sorulan Sorular",
+    "subtitle": "Merak ettiğiniz konuların yanıtları."
+  },
+  "campaigns": {
+    "title": "Kampanyalar",
+    "subtitle": "Yolculuğunuzu avantajlı fırsatlarla planlayın.",
+    "cta": "Hemen İncele",
+    "badge": "YAZA ÖZEL KAMPANYA"
+  },
+  "vehicle": {
+    "details": "Teknik Detaylar",
+    "info": "Araç Bilgileri",
+    "brand": "Marka",
+    "model": "Model",
+    "year": "Model Yılı",
+    "gear": "Vites",
+    "fuel": "Yakıt",
+    "seats": "Koltuk",
+    "bags": "Bagaj",
+    "minAge": "Minimum Yaş",
+    "features": "Öne Çıkan Özellikler",
+    "about": "Araç Hakkında",
+    "included": "Vergiler dahil başlangıç fiyatıdır.",
+    "book": "Aracı Kirala",
+    "instant": "Hemen Teslim",
+    "insurance": "Tam Kasko",
+    "support": "7/24 Destek",
+    "cancel": "Ücretsiz İptal",
+    "ageYears": "{{count}} Yaş"
+  },
+  "booking": {
+    "title": "Rezervasyonu Tamamla",
+    "extras": "Ek Hizmetler",
+    "driver": "Sürücü Bilgileri",
+    "name": "Ad Soyad",
+    "email": "E-posta",
+    "phone": "Telefon",
+    "nationalId": "T.C. Kimlik No (opsiyonel)",
+    "coupon": "Kampanya kodu",
+    "notes": "Not",
+    "summary": "Özet",
+    "days": "{{count}} gün",
+    "oneWay": "Tek yön ücreti",
+    "discount": "İndirim",
+    "total": "Toplam",
+    "submit": "Rezervasyonu Onayla",
+    "success": "Rezervasyonunuz alındı",
+    "code": "Rezervasyon kodu",
+    "unavailable": "Seçilen tarihlerde bu araç müsait değil.",
+    "invalid": "Lütfen zorunlu alanları doldurun.",
+    "loginHint": "Kayıtlı müşteriyseniz giriş yaparak rezervasyonlarınızı takip edebilirsiniz."
+  },
+  "auth": {
+    "loginTitle": "Giriş Yap",
+    "registerTitle": "Üye Ol",
+    "password": "Şifre",
+    "submitLogin": "Giriş",
+    "submitRegister": "Hesap Oluştur",
+    "noAccount": "Hesabınız yok mu?",
+    "hasAccount": "Zaten üye misiniz?",
+    "error": "E-posta veya şifre hatalı.",
+    "exists": "Bu e-posta ile kayıtlı bir hesap var."
+  },
+  "account": {
+    "title": "Rezervasyonlarım",
+    "empty": "Henüz rezervasyonunuz yok.",
+    "status": "Durum"
+  },
+  "contact": {
+    "kicker": "Premium Destek",
+    "title": "İletişim",
+    "subtitle": "Rezervasyon, değişiklik ve tüm sorularınız için deneyimli ekibimiz yanınızda.",
+    "formTitle": "Bize mesaj gönderin",
+    "formSubtitle": "Formu doldurun, ekibimiz talebinizle ilgili size dönüş yapsın.",
+    "message": "Mesajınız",
+    "send": "Mesaj Gönder",
+    "success": "Mesajınız alındı. En kısa sürede dönüş yapacağız.",
+    "office": "Merkez Ofis",
+    "always": "7/24 yanınızdayız"
+  },
+  "footer": {
+    "blurb": "Premium araç kiralama deneyimi ile yolculuklarınız daha konforlu ve güvenli.",
+    "company": "Kurumsal",
+    "info": "Bilgilendirme",
+    "service": "Müşteri Hizmetleri",
+    "newsletter": "Bültenimize Abone Olun",
+    "newsletterHint": "Kampanya ve yeniliklerden haberdar olun.",
+    "subscribe": "Abone Ol",
+    "rights": "Tüm hakları saklıdır.",
+    "about": "Hakkımızda",
+    "terms": "Kiralama Koşulları",
+    "privacy": "Gizlilik Politikası",
+    "kvkk": "KVKK",
+    "cookies": "Çerez Politikası",
+    "help": "Yardım Merkezi",
+    "cta": "Şimdi Kirala, Yola Çık!"
+  },
+  "status": {
+    "PENDING": "Onay bekliyor",
+    "CONFIRMED": "Onaylandı",
+    "ACTIVE": "Teslim edildi",
+    "COMPLETED": "Tamamlandı",
+    "CANCELLED": "İptal"
+  },
+  "admin": {
+    "dashboard": "Özet",
+    "vehicles": "Filo",
+    "reservations": "Rezervasyonlar",
+    "customers": "Müşteriler",
+    "locations": "Lokasyonlar",
+    "extras": "Ek hizmetler",
+    "campaigns": "Kampanyalar",
+    "inbox": "Bildirimler",
+    "channels": "Kanallar",
+    "rules": "Bildirim kuralları",
+    "settings": "Özelleştirme",
+    "content": "İçerik",
+    "audit": "Denetim",
+    "signIn": "Yönetici girişi"
+  },
+  "common": {
+    "save": "Kaydet",
+    "saved": "Kaydedildi",
+    "loading": "Yükleniyor",
+    "search": "Ara",
+    "actions": "İşlemler",
+    "edit": "Düzenle",
+    "create": "Oluştur",
+    "back": "Geri",
+    "yes": "Evet",
+    "no": "Hayır"
+  }
+}

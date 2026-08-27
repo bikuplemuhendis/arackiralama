@@ -1,0 +1,392 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  CUSTOMER
+  STAFF
+  ADMIN
+}
+
+enum Transmission {
+  AUTOMATIC
+  MANUAL
+}
+
+enum FuelType {
+  PETROL
+  DIESEL
+  HYBRID
+  ELECTRIC
+}
+
+enum ReservationStatus {
+  PENDING
+  CONFIRMED
+  ACTIVE
+  COMPLETED
+  CANCELLED
+}
+
+enum ChannelType {
+  IN_APP
+  EMAIL
+  SMS
+  WEBHOOK
+}
+
+enum NotificationEvent {
+  RESERVATION_CREATED
+  RESERVATION_CONFIRMED
+  RESERVATION_CANCELLED
+  RESERVATION_STATUS_CHANGED
+  CONTACT_SUBMITTED
+  CAMPAIGN_PUBLISHED
+  RETURN_DUE
+  NEWSLETTER_SUBSCRIBED
+}
+
+enum DeliveryStatus {
+  QUEUED
+  SENT
+  FAILED
+  SKIPPED
+}
+
+model User {
+  id            String         @id @default(cuid())
+  email         String         @unique
+  passwordHash  String
+  name          String
+  phone         String?
+  nationalId    String?
+  companyName   String?
+  taxNumber     String?
+  role          Role           @default(CUSTOMER)
+  locale        String         @default("tr")
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+  sessions      Session[]
+  reservations  Reservation[]
+  notifications Notification[]
+  auditLogs     AuditLog[]
+}
+
+model Session {
+  id        String   @id @default(cuid())
+  token     String   @unique
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+}
+
+model Category {
+  id           String                @id @default(cuid())
+  slug         String                @unique
+  sortOrder    Int                   @default(0)
+  vehicles     Vehicle[]
+  translations CategoryTranslation[]
+}
+
+model CategoryTranslation {
+  id         String   @id @default(cuid())
+  categoryId String
+  category   Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  locale     String
+  name       String
+  @@unique([categoryId, locale])
+}
+
+model Location {
+  id              String                @id @default(cuid())
+  code            String                @unique
+  city            String
+  isAirport       Boolean               @default(false)
+  fleetSizeHint   Int                   @default(0)
+  active          Boolean               @default(true)
+  sortOrder       Int                   @default(0)
+  translations    LocationTranslation[]
+  pickups         Reservation[]         @relation("PickupLocation")
+  dropoffs        Reservation[]         @relation("DropoffLocation")
+}
+
+model LocationTranslation {
+  id         String   @id @default(cuid())
+  locationId String
+  location   Location @relation(fields: [locationId], references: [id], onDelete: Cascade)
+  locale     String
+  name       String
+  address    String?
+  @@unique([locationId, locale])
+}
+
+model Vehicle {
+  id              String               @id @default(cuid())
+  slug            String               @unique
+  brand           String
+  model           String
+  year            Int
+  transmission    Transmission
+  fuel            FuelType
+  seats           Int                  @default(5)
+  bags            Int                  @default(2)
+  minAge          Int                  @default(21)
+  dailyRateKurus  Int
+  depositKurus    Int                  @default(0)
+  categoryId      String
+  category        Category             @relation(fields: [categoryId], references: [id])
+  imageUrl        String?
+  active          Boolean              @default(true)
+  featured        Boolean              @default(true)
+  featuresJson    String               @default("[]")
+  createdAt       DateTime             @default(now())
+  updatedAt       DateTime             @updatedAt
+  translations    VehicleTranslation[]
+  seasonalPrices  SeasonalPrice[]
+  reservations    Reservation[]
+}
+
+model VehicleTranslation {
+  id          String  @id @default(cuid())
+  vehicleId   String
+  vehicle     Vehicle @relation(fields: [vehicleId], references: [id], onDelete: Cascade)
+  locale      String
+  tagline     String?
+  description String?
+  @@unique([vehicleId, locale])
+}
+
+model SeasonalPrice {
+  id             String   @id @default(cuid())
+  vehicleId      String
+  vehicle        Vehicle  @relation(fields: [vehicleId], references: [id], onDelete: Cascade)
+  startsOn       DateTime
+  endsOn         DateTime
+  dailyRateKurus Int
+}
+
+model Extra {
+  id             String             @id @default(cuid())
+  slug           String             @unique
+  dailyRateKurus Int                @default(0)
+  oneTimeKurus   Int                @default(0)
+  active         Boolean            @default(true)
+  sortOrder      Int                @default(0)
+  translations   ExtraTranslation[]
+  reservations   ReservationExtra[]
+}
+
+model ExtraTranslation {
+  id          String  @id @default(cuid())
+  extraId     String
+  extra       Extra   @relation(fields: [extraId], references: [id], onDelete: Cascade)
+  locale      String
+  name        String
+  description String?
+  @@unique([extraId, locale])
+}
+
+model Campaign {
+  id              String                @id @default(cuid())
+  slug            String                @unique
+  code            String?               @unique
+  percentOff      Int?
+  amountOffKurus  Int?
+  startsOn        DateTime?
+  endsOn          DateTime?
+  active          Boolean               @default(true)
+  highlight       Boolean               @default(false)
+  translations    CampaignTranslation[]
+  reservations    Reservation[]
+}
+
+model CampaignTranslation {
+  id          String   @id @default(cuid())
+  campaignId  String
+  campaign    Campaign @relation(fields: [campaignId], references: [id], onDelete: Cascade)
+  locale      String
+  title       String
+  summary     String?
+  body        String?
+  @@unique([campaignId, locale])
+}
+
+model Reservation {
+  id                String             @id @default(cuid())
+  code              String             @unique
+  userId            String?
+  user              User?              @relation(fields: [userId], references: [id])
+  guestName         String
+  guestEmail        String
+  guestPhone        String
+  vehicleId         String
+  vehicle           Vehicle            @relation(fields: [vehicleId], references: [id])
+  pickupLocationId  String
+  pickupLocation    Location           @relation("PickupLocation", fields: [pickupLocationId], references: [id])
+  dropoffLocationId String
+  dropoffLocation   Location           @relation("DropoffLocation", fields: [dropoffLocationId], references: [id])
+  pickupAt          DateTime
+  dropoffAt         DateTime
+  status            ReservationStatus  @default(PENDING)
+  dailyRateKurus    Int
+  days              Int
+  extrasTotalKurus  Int                @default(0)
+  oneWayFeeKurus    Int                @default(0)
+  discountKurus     Int                @default(0)
+  taxKurus          Int                @default(0)
+  totalKurus        Int
+  currency          String             @default("TRY")
+  notes             String?
+  campaignId        String?
+  campaign          Campaign?          @relation(fields: [campaignId], references: [id])
+  createdAt         DateTime           @default(now())
+  updatedAt         DateTime           @updatedAt
+  extras            ReservationExtra[]
+}
+
+model ReservationExtra {
+  id             String      @id @default(cuid())
+  reservationId  String
+  reservation    Reservation @relation(fields: [reservationId], references: [id], onDelete: Cascade)
+  extraId        String
+  extra          Extra       @relation(fields: [extraId], references: [id])
+  quantity       Int         @default(1)
+  amountKurus    Int
+}
+
+model Page {
+  id           String            @id @default(cuid())
+  slug         String            @unique
+  published    Boolean           @default(true)
+  translations PageTranslation[]
+}
+
+model PageTranslation {
+  id       String @id @default(cuid())
+  pageId   String
+  page     Page   @relation(fields: [pageId], references: [id], onDelete: Cascade)
+  locale   String
+  title    String
+  body     String
+  seoTitle String?
+  @@unique([pageId, locale])
+}
+
+model Faq {
+  id           String           @id @default(cuid())
+  sortOrder    Int              @default(0)
+  published    Boolean          @default(true)
+  translations FaqTranslation[]
+}
+
+model FaqTranslation {
+  id     String @id @default(cuid())
+  faqId  String
+  faq    Faq    @relation(fields: [faqId], references: [id], onDelete: Cascade)
+  locale String
+  question String
+  answer   String
+  @@unique([faqId, locale])
+}
+
+model Setting {
+  key   String @id
+  value String
+}
+
+model NotificationChannel {
+  id      String      @id @default(cuid())
+  type    ChannelType
+  name    String
+  enabled Boolean     @default(true)
+  config  String      @default("{}")
+}
+
+model NotificationTemplate {
+  id          String            @id @default(cuid())
+  event       NotificationEvent
+  locale      String
+  channelType ChannelType
+  subject     String
+  body        String
+  @@unique([event, locale, channelType])
+}
+
+model NotificationRule {
+  id            String            @id @default(cuid())
+  name          String
+  event         NotificationEvent
+  enabled       Boolean           @default(true)
+  recipient     String            @default("BOTH")
+  customEmails  String            @default("")
+  channelIds    String            @default("[]")
+  createdAt     DateTime          @default(now())
+  updatedAt     DateTime          @updatedAt
+}
+
+model Notification {
+  id        String            @id @default(cuid())
+  userId    String?
+  user      User?             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  event     NotificationEvent
+  title     String
+  body      String
+  payload   String            @default("{}")
+  readAt    DateTime?
+  createdAt DateTime          @default(now())
+}
+
+model NotificationLog {
+  id          String            @id @default(cuid())
+  channelType ChannelType
+  event       NotificationEvent
+  to          String
+  status      DeliveryStatus    @default(QUEUED)
+  error       String?
+  payload     String            @default("{}")
+  createdAt   DateTime          @default(now())
+}
+
+model ContactMessage {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  message   String
+  handled   Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model NewsletterSubscriber {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  locale    String   @default("tr")
+  createdAt DateTime @default(now())
+}
+
+model CorporateLead {
+  id          String   @id @default(cuid())
+  companyName String
+  contactName String
+  email       String
+  phone       String?
+  fleetSize   String?
+  message     String?
+  createdAt   DateTime @default(now())
+}
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  userId    String?
+  user      User?    @relation(fields: [userId], references: [id])
+  action    String
+  entity    String
+  entityId  String?
+  meta      String   @default("{}")
+  createdAt DateTime @default(now())
+}

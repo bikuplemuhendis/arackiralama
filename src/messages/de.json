@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "title": "Rentcar Premium | Autovermietung",
+    "description": "Premium-Autovermietung in der Türkei an Flughäfen und Stadtbüros."
+  },
+  "nav": {
+    "home": "Startseite",
+    "vehicles": "Fahrzeuge",
+    "campaigns": "Angebote",
+    "corporate": "Geschäftskunden",
+    "blog": "Blog",
+    "contact": "Kontakt",
+    "login": "Anmelden",
+    "register": "Registrieren",
+    "account": "Konto",
+    "admin": "Admin",
+    "logout": "Abmelden",
+    "support": "Support"
+  },
+  "hero": {
+    "pickup": "Abholung",
+    "dropoff": "Rückgabe",
+    "pickupDate": "Abholdatum",
+    "dropoffDate": "Rückgabedatum",
+    "selectPlace": "Abholort wählen",
+    "selectDrop": "Rückgabeort wählen",
+    "search": "Fahrzeuge anzeigen"
+  },
+  "trust": {
+    "customers": "Zufriedene Kunden",
+    "rating": "Kundenbewertung",
+    "roadside": "Pannenhilfe",
+    "secure": "Sichere Zahlung",
+    "secureValue": "100% Sicher"
+  },
+  "fleet": {
+    "title": "Wählen Sie das passende Auto",
+    "subtitle": "Entdecken Sie Premium-Fahrzeuge für Ihre Reise.",
+    "all": "Alle",
+    "seeAll": "Alle Fahrzeuge",
+    "rent": "Jetzt mieten",
+    "perDay": "/ Tag",
+    "empty": "In dieser Kategorie sind noch keine Fahrzeuge.",
+    "automatic": "Automatik",
+    "manual": "Schaltgetriebe",
+    "petrol": "Benzin",
+    "diesel": "Diesel",
+    "hybrid": "Hybrid",
+    "electric": "Elektro",
+    "seats": "{{count}} Sitze",
+    "bags": "{{count}} Gepäck"
+  },
+  "steps": {
+    "title": "So funktioniert die Miete",
+    "subtitle": "Mieten Sie in drei einfachen Schritten.",
+    "oneTitle": "Reservieren",
+    "oneBody": "Datum und Standort wählen.",
+    "twoTitle": "Abholen",
+    "twoBody": "Das Auto am gewählten Standort übernehmen.",
+    "threeTitle": "Fahren",
+    "threeBody": "Genießen Sie eine komfortable Fahrt."
+  },
+  "locations": {
+    "title": "Beliebte Stationen",
+    "subtitle": "Wählen Sie den nächstgelegenen Standort.",
+    "cars": "{{count}}+ Fahrzeuge"
+  },
+  "corporate": {
+    "title": "Geschäftliche Autovermietung",
+    "subtitle": "Maßgeschneiderte Flottenlösungen, bessere Preise und einfache Rechnungsstellung.",
+    "cta": "Angebot anfordern",
+    "company": "Firmenname",
+    "contact": "Ansprechpartner",
+    "fleet": "Flottenbedarf",
+    "send": "Anfrage senden",
+    "success": "Ihre Anfrage ist eingegangen. Unser Firmenservice kontaktiert Sie."
+  },
+  "faq": {
+    "title": "Häufige Fragen",
+    "subtitle": "Antworten auf die wichtigsten Themen."
+  },
+  "campaigns": {
+    "title": "Angebote",
+    "subtitle": "Planen Sie Ihre Reise mit Saisonvorteilen.",
+    "cta": "Entdecken",
+    "badge": "SOMMERANGEBOT"
+  },
+  "vehicle": {
+    "details": "Technische Details",
+    "info": "Fahrzeugdaten",
+    "brand": "Marke",
+    "model": "Modell",
+    "year": "Baujahr",
+    "gear": "Getriebe",
+    "fuel": "Kraftstoff",
+    "seats": "Sitze",
+    "bags": "Gepäck",
+    "minAge": "Mindestalter",
+    "features": "Ausstattung",
+    "about": "Über das Fahrzeug",
+    "included": "Startpreis inklusive Steuern.",
+    "book": "Dieses Auto mieten",
+    "instant": "Schnelle Übergabe",
+    "insurance": "Vollkasko",
+    "support": "24/7 Support",
+    "cancel": "Kostenlose Stornierung",
+    "ageYears": "{{count}} Jahre"
+  },
+  "booking": {
+    "title": "Reservierung abschließen",
+    "extras": "Extras",
+    "driver": "Fahrerdaten",
+    "name": "Name",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "nationalId": "Ausweisnummer (optional)",
+    "coupon": "Aktionscode",
+    "notes": "Hinweis",
+    "summary": "Übersicht",
+    "days": "{{count}} Tage",
+    "oneWay": "One-Way-Gebühr",
+    "discount": "Rabatt",
+    "total": "Gesamt",
+    "submit": "Reservierung bestätigen",
+    "success": "Ihre Reservierung ist eingegangen",
+    "code": "Reservierungscode",
+    "unavailable": "Dieses Fahrzeug ist in dem Zeitraum nicht verfügbar.",
+    "invalid": "Bitte füllen Sie die Pflichtfelder aus.",
+    "loginHint": "Bereits Kunde? Melden Sie sich an, um Buchungen zu verfolgen."
+  },
+  "auth": {
+    "loginTitle": "Anmelden",
+    "registerTitle": "Konto erstellen",
+    "password": "Passwort",
+    "submitLogin": "Anmelden",
+    "submitRegister": "Registrieren",
+    "noAccount": "Noch kein Konto?",
+    "hasAccount": "Bereits registriert?",
+    "error": "E-Mail oder Passwort ungültig.",
+    "exists": "Für diese E-Mail existiert bereits ein Konto."
+  },
+  "account": {
+    "title": "Meine Reservierungen",
+    "empty": "Sie haben noch keine Reservierungen.",
+    "status": "Status"
+  },
+  "contact": {
+    "kicker": "Premium-Support",
+    "title": "Kontakt",
+    "subtitle": "Unser Team hilft bei Reservierungen, Änderungen und allen Fragen.",
+    "formTitle": "Nachricht senden",
+    "formSubtitle": "Füllen Sie das Formular aus, wir antworten zeitnah.",
+    "message": "Ihre Nachricht",
+    "send": "Senden",
+    "success": "Nachricht erhalten. Wir antworten in Kürze.",
+    "office": "Zentrale",
+    "always": "Wir sind 24/7 für Sie da"
+  },
+  "footer": {
+    "blurb": "Premium-Miete für komfortablere und sicherere Reisen.",
+    "company": "Unternehmen",
+    "info": "Informationen",
+    "service": "Kundenservice",
+    "newsletter": "Newsletter abonnieren",
+    "newsletterHint": "Angebote und Neuigkeiten zuerst erfahren.",
+    "subscribe": "Abonnieren",
+    "rights": "Alle Rechte vorbehalten.",
+    "about": "Über uns",
+    "terms": "Mietbedingungen",
+    "privacy": "Datenschutz",
+    "kvkk": "KVKK",
+    "cookies": "Cookie-Richtlinie",
+    "help": "Hilfezentrum",
+    "cta": "Jetzt mieten und losfahren!"
+  },
+  "status": {
+    "PENDING": "Ausstehend",
+    "CONFIRMED": "Bestätigt",
+    "ACTIVE": "Vermietet",
+    "COMPLETED": "Abgeschlossen",
+    "CANCELLED": "Storniert"
+  },
+  "admin": {
+    "dashboard": "Übersicht",
+    "vehicles": "Flotte",
+    "reservations": "Reservierungen",
+    "customers": "Kunden",
+    "locations": "Standorte",
+    "extras": "Extras",
+    "campaigns": "Kampagnen",
+    "inbox": "Benachrichtigungen",
+    "channels": "Kanäle",
+    "rules": "Benachrichtigungsregeln",
+    "settings": "Anpassung",
+    "content": "Inhalte",
+    "audit": "Protokoll",
+    "signIn": "Admin-Anmeldung"
+  },
+  "common": {
+    "save": "Speichern",
+    "saved": "Gespeichert",
+    "loading": "Laden",
+    "search": "Suche",
+    "actions": "Aktionen",
+    "edit": "Bearbeiten",
+    "create": "Erstellen",
+    "back": "Zurück",
+    "yes": "Ja",
+    "no": "Nein"
+  }
+}

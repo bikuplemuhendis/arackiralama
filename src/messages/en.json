@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "title": "Rentcar Premium | Car Rental",
+    "description": "Premium car rental across Turkey from airports and city offices."
+  },
+  "nav": {
+    "home": "Home",
+    "vehicles": "Fleet",
+    "campaigns": "Offers",
+    "corporate": "Corporate",
+    "blog": "Blog",
+    "contact": "Contact",
+    "login": "Sign in",
+    "register": "Register",
+    "account": "My account",
+    "admin": "Admin",
+    "logout": "Sign out",
+    "support": "Support"
+  },
+  "hero": {
+    "pickup": "Pick-up location",
+    "dropoff": "Drop-off location",
+    "pickupDate": "Pick-up date",
+    "dropoffDate": "Drop-off date",
+    "selectPlace": "Select pick-up",
+    "selectDrop": "Select drop-off",
+    "search": "Show cars"
+  },
+  "trust": {
+    "customers": "Happy customers",
+    "rating": "Customer rating",
+    "roadside": "Roadside assist",
+    "secure": "Secure payment",
+    "secureValue": "100% Secure"
+  },
+  "fleet": {
+    "title": "Choose the right car",
+    "subtitle": "Discover premium cars matched to your trip.",
+    "all": "All",
+    "seeAll": "View all cars",
+    "rent": "Rent now",
+    "perDay": "/ day",
+    "empty": "No cars in this category yet.",
+    "automatic": "Automatic",
+    "manual": "Manual",
+    "petrol": "Petrol",
+    "diesel": "Diesel",
+    "hybrid": "Hybrid",
+    "electric": "Electric",
+    "seats": "{{count}} seats",
+    "bags": "{{count}} bags"
+  },
+  "steps": {
+    "title": "How renting works",
+    "subtitle": "Hire your car in three easy steps.",
+    "oneTitle": "Book",
+    "oneBody": "Choose dates and locations.",
+    "twoTitle": "Pick up",
+    "twoBody": "Collect the car at your selected location.",
+    "threeTitle": "Drive",
+    "threeBody": "Enjoy a comfortable journey."
+  },
+  "locations": {
+    "title": "Popular pick-up points",
+    "subtitle": "Choose the location closest to you.",
+    "cars": "{{count}}+ cars"
+  },
+  "corporate": {
+    "title": "Corporate car rental",
+    "subtitle": "Tailored fleet solutions, better rates and easy invoicing for your company.",
+    "cta": "Request a quote",
+    "company": "Company name",
+    "contact": "Contact name",
+    "fleet": "Fleet need",
+    "send": "Send request",
+    "success": "We received your request. Our corporate team will contact you."
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "subtitle": "Answers to the most common topics."
+  },
+  "campaigns": {
+    "title": "Offers",
+    "subtitle": "Plan your trip with seasonal advantages.",
+    "cta": "Explore",
+    "badge": "SUMMER OFFER"
+  },
+  "vehicle": {
+    "details": "Specifications",
+    "info": "Vehicle details",
+    "brand": "Brand",
+    "model": "Model",
+    "year": "Year",
+    "gear": "Transmission",
+    "fuel": "Fuel",
+    "seats": "Seats",
+    "bags": "Luggage",
+    "minAge": "Minimum age",
+    "features": "Highlights",
+    "about": "About the car",
+    "included": "Starting price, taxes included.",
+    "book": "Rent this car",
+    "instant": "Fast delivery",
+    "insurance": "Full cover",
+    "support": "24/7 support",
+    "cancel": "Free cancellation",
+    "ageYears": "{{count}} years"
+  },
+  "booking": {
+    "title": "Complete your booking",
+    "extras": "Extras",
+    "driver": "Driver details",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "nationalId": "National ID (optional)",
+    "coupon": "Promo code",
+    "notes": "Notes",
+    "summary": "Summary",
+    "days": "{{count}} days",
+    "oneWay": "One-way fee",
+    "discount": "Discount",
+    "total": "Total",
+    "submit": "Confirm reservation",
+    "success": "Your reservation is received",
+    "code": "Reservation code",
+    "unavailable": "This car is not available for the selected dates.",
+    "invalid": "Please fill in the required fields.",
+    "loginHint": "Already a customer? Sign in to track your bookings."
+  },
+  "auth": {
+    "loginTitle": "Sign in",
+    "registerTitle": "Create account",
+    "password": "Password",
+    "submitLogin": "Sign in",
+    "submitRegister": "Register",
+    "noAccount": "No account yet?",
+    "hasAccount": "Already registered?",
+    "error": "Invalid email or password.",
+    "exists": "An account with this email already exists."
+  },
+  "account": {
+    "title": "My reservations",
+    "empty": "You have no reservations yet.",
+    "status": "Status"
+  },
+  "contact": {
+    "kicker": "Premium support",
+    "title": "Contact",
+    "subtitle": "Our team is here for bookings, changes and every question.",
+    "formTitle": "Send us a message",
+    "formSubtitle": "Fill in the form and we will get back to you.",
+    "message": "Your message",
+    "send": "Send message",
+    "success": "Message received. We will reply shortly.",
+    "office": "Head office",
+    "always": "We are here 24/7"
+  },
+  "footer": {
+    "blurb": "A premium rental experience for more comfortable and safer journeys.",
+    "company": "Company",
+    "info": "Information",
+    "service": "Customer service",
+    "newsletter": "Subscribe to our newsletter",
+    "newsletterHint": "Be first to hear about offers and news.",
+    "subscribe": "Subscribe",
+    "rights": "All rights reserved.",
+    "about": "About us",
+    "terms": "Rental terms",
+    "privacy": "Privacy policy",
+    "kvkk": "KVKK",
+    "cookies": "Cookie policy",
+    "help": "Help center",
+    "cta": "Book now and hit the road!"
+  },
+  "status": {
+    "PENDING": "Pending",
+    "CONFIRMED": "Confirmed",
+    "ACTIVE": "On rent",
+    "COMPLETED": "Completed",
+    "CANCELLED": "Cancelled"
+  },
+  "admin": {
+    "dashboard": "Overview",
+    "vehicles": "Fleet",
+    "reservations": "Reservations",
+    "customers": "Customers",
+    "locations": "Locations",
+    "extras": "Extras",
+    "campaigns": "Campaigns",
+    "inbox": "Notifications",
+    "channels": "Channels",
+    "rules": "Notification rules",
+    "settings": "Customization",
+    "content": "Content",
+    "audit": "Audit",
+    "signIn": "Admin sign in"
+  },
+  "common": {
+    "save": "Save",
+    "saved": "Saved",
+    "loading": "Loading",
+    "search": "Search",
+    "actions": "Actions",
+    "edit": "Edit",
+    "create": "Create",
+    "back": "Back",
+    "yes": "Yes",
+    "no": "No"
+  }
+}
