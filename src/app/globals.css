@@ -583,7 +583,11 @@ a {
   color: var(--muted);
 }
 
-.page-hero {
+.split-2 {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 28px;
+}
   padding: 28px 0 10px;
 }
 
@@ -734,7 +738,8 @@ a {
   .stat-grid,
   .footer-grid,
   .faq-grid,
-  .steps {
+  .steps,
+  .split-2 {
     grid-template-columns: 1fr;
   }
   .hero h1 {

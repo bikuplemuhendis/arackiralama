@@ -15,7 +15,7 @@ export default async function ContactPage({
   const brand = await getBrandSettings();
   return (
     <section className="section">
-      <div className="container" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 28 }}>
+      <div className="container split-2">
         <div>
           <p className="kicker">{t("contact.kicker")}</p>
           <h1>{t("contact.title")}</h1>

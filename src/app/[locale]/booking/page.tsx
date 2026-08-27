@@ -60,7 +60,7 @@ export default async function BookingPage({
 
   return (
     <section className="section">
-      <div className="container" style={{ display: "grid", gridTemplateColumns: "1.15fr .85fr", gap: 24 }}>
+      <div className="container split-2">
         <div>
           <h1>{t("booking.title")}</h1>
           {error === "unavailable" ? <div className="alert-error alert">{t("booking.unavailable")}</div> : null}

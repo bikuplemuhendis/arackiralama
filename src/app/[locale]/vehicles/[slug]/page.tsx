@@ -29,7 +29,7 @@ export default async function VehicleDetailPage({
   const bookUrl = locPath(locale, "/booking");
   return (
     <section className="section">
-      <div className="container" style={{ display: "grid", gridTemplateColumns: "1.2fr .8fr", gap: 28 }}>
+      <div className="container split-2">
         <div>
           <p className="kicker">{category?.name}</p>
           <h1 style={{ marginTop: 0 }}>
